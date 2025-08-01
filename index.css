@@ -1,0 +1,43 @@
+.navcontainer{
+    width: 100%;
+    height: 50px;
+    background-color:rgb(159, 144, 144);
+}
+.imgcontainer{
+    width: 100%;
+    height: 350px;
+    background-color: beige;
+    display: flex;
+    flex-direction: row;
+   
+}
+.imgsp{
+    display: flex;
+    justify-content: center;
+    width: 40%;
+    /* background-color: blue; */
+    height: 100%;
+    align-items: center;
+}
+.imgsp img{
+    height: 300px;
+}
+.border{
+    height: 70px;
+    width: 5px;
+    background-color: black;
+}
+.my{
+    padding-top: 100px;
+}
+.grid{
+    width: 100%;
+    /* background-color: rgb(193, 190, 190);
+     */
+}
+#imgbg{
+    background-color:rgb(227, 222, 222);
+}
+#contact{
+background-color: cornsilk;
+}
